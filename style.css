@@ -1,0 +1,65 @@
+body {
+    background-color: rgb(7, 4, 9);
+}
+.cabecera {
+    display: flex;
+    align-items: center;
+    gap: 100px; /* Separación entre el texto y el gato */
+    margin-left: 20px;
+}
+h1.Titulo {
+    margin: 0;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.5em;
+    color: rgb(0, 174, 26);
+}
+.gato-cute {
+    display: flex;
+    margin-top: 50px;
+    width: 3%;
+    height: 3%;
+    padding: 2px;
+}
+p.wordlettlerspace {
+    margin-left: 20px;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(0, 113, 17);
+    letter-spacing: 0.5em;
+}
+.imagenes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 3em;
+}
+.producto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    aspect-ratio: 1 / 1;
+    padding: 15px;
+}
+.options {
+    width: 100%;
+    height: 82%;
+    object-fit: contain;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 2px dotted green;
+    border-radius: 1em;
+}
+.precio {
+    text-align: center;
+    font-family: "Silkscreen", sans-serif;
+    font-size: 1.2em;
+    color: rgb(0, 174, 26);
+    border: 2px solid rgb(128, 0, 0);
+    border-radius: 2em;
+    
+}
